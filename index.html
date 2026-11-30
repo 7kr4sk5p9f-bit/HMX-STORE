@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090610">
+<title>HMX | Buy & Enjoy</title>
+<style>
+:root{--bg:#090610;--panel:#151020;--line:#38205d;--purple:#9b4dff;--light:#e9ddff;--muted:#aa9bbd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#291044 0,transparent 38%),var(--bg);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#090610eF;border-bottom:1px solid #38205d;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(12px)}
+.brand{font-weight:950;font-size:25px;letter-spacing:2px}.brand span{color:var(--purple)}.tag{font-size:10px;letter-spacing:4px;color:var(--muted)}
+nav{display:flex;gap:18px}nav a{color:#d9c9ed;text-decoration:none;font-size:14px}
+button,.btn{border:0;border-radius:14px;padding:12px 18px;background:linear-gradient(120deg,#a64cff,#5e20b5);color:white;font-weight:750;cursor:pointer;text-decoration:none}
+.hero{padding:70px 6% 55px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;max-width:1150px;margin:auto}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.15;margin:12px 0}.glow{color:#b879ff}.hero p{color:#c4b5d6;line-height:1.9;max-width:560px}
+.hero-art{min-height:250px;border:1px solid var(--line);border-radius:28px;background:radial-gradient(circle at 50% 40%,#6f2ab7 0,#211032 36%,#100b19 72%);display:grid;place-items:center;box-shadow:0 0 50px #7a2bd52b}
+.hero-art strong{font-size:clamp(70px,13vw,130px);text-shadow:0 0 35px #b15cff;letter-spacing:5px}
+section{max-width:1150px;margin:0 auto;padding:30px 5% 55px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}h2{font-size:28px;margin:0}.sub{color:var(--muted);margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{background:linear-gradient(145deg,#1a1228,#100c18);border:1px solid var(--line);border-radius:20px;padding:20px;position:relative;overflow:hidden}.card:before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;background:#8e36ff18;top:-70px;left:-40px}
+.rank{font-size:13px;color:#c8a7ff;font-weight:800}.price{font-size:34px;font-weight:900;margin:15px 0 4px}.price small{font-size:13px;color:var(--muted)}.details{color:#c5b7d6;line-height:1.9;font-size:14px;min-height:58px}.card button{width:100%;margin-top:12px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.info article{border:1px solid var(--line);background:#120d1c;border-radius:18px;padding:18px}.info b{display:block;margin-bottom:7px}.info p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.faq details{background:#120d1c;border:1px solid var(--line);padding:16px;border-radius:14px;margin:10px 0}.faq summary{cursor:pointer;font-weight:700}.faq p{color:#c5b7d6;line-height:1.8}
+footer{border-top:1px solid var(--line);padding:25px 5%;text-align:center;color:var(--muted);font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:10;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.dialog{background:#171020;border:1px solid var(--line);border-radius:20px;padding:22px;width:min(100%,460px)}.dialog h3{margin-top:0}.dialog p{color:#c8bad8;line-height:1.7}.dialog .actions{display:flex;gap:10px;flex-wrap:wrap}.secondary{background:#30243d}.notice{font-size:12px;color:#a99bb8;margin-top:14px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{min-height:190px}.info{grid-template-columns:1fr}nav{gap:10px}nav a{font-size:12px}}
+@media(max-width:480px){header{padding:12px 4%}.brand{font-size:21px}.tag{letter-spacing:2px}nav a:nth-child(2){display:none}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+ <div><div class="brand">H<span>M</span>X</div><div class="tag">BUY & ENJOY</div></div>
+ <nav><a href="#plans">الباقات</a><a href="#why">عن المتجر</a><a href="#faq">الأسئلة</a></nav>
+ <button onclick="showContact()">الدعم</button>
+</header>
+<main>
+ <div class="hero">
+  <div><div class="rank">مرحبًا بك في HMX</div><h1>تجربتك الرقمية<br><span class="glow">بمكان واحد.</span></h1>
+   <p>متجر رقمي بهوية عصرية وتجربة طلب واضحة. تصفّح الباقات والخدمات الرقمية المصرّح بتقديمها، واقرأ الشروط قبل الطلب.</p>
+   <a class="btn" href="#plans">تصفّح الباقات ←</a>
+  </div>
+  <div class="hero-art"><strong>HMX</strong></div>
+ </div>
+ <section id="plans">
+  <div class="section-head"><div><h2>باقات الاشتراك</h2><p class="sub">اختر الباقة المناسبة لك</p></div></div>
+  <div class="grid">
+   <article class="card"><div class="rank">🥉 البرونزية</div><div class="price">16 <small>ريال</small></div><div class="details">المدة: شهر<br>الضمان: لا يوجد</div><button onclick="choose('البرونزية',16,'شهر','لا يوجد')">عرض التفاصيل</button></article>
+   <article class="card"><div class="rank">🥈 الفضية</div><div class="price">30 <small>ريال</small></div><div class="details">المدة: شهر<br>الضمان: أسبوع</div><button onclick="choose('الفضية',30,'شهر','أسبوع')">عرض التفاصيل</button></article>
+   <article class="card"><div class="rank">🥇 البلاتينية</div><div class="price">100 <small>ريال</small></div><div class="details">المدة: 6 أشهر<br>الضمان: 3 أشهر</div><button onclick="choose('البلاتينية',100,'6 أشهر','3 أشهر')">عرض التفاصيل</button></article>
+   <article class="card"><div class="rank">💎 الألماسية</div><div class="price">180 <small>ريال</small></div><div class="details">المدة: سنة<br>الضمان: 6 أشهر</div><button onclick="choose('الألماسية',180,'سنة','6 أشهر')">عرض التفاصيل</button></article>
+  </div>
+ </section>
+ <section id="why"><div class="section-head"><div><h2>تجربة واضحة</h2><p class="sub">معلومات وشروط ظاهرة قبل إتمام أي طلب</p></div></div>
+  <div class="info"><article><b>◈ تفاصيل واضحة</b><p>المدة والسعر والضمان موضحة لكل باقة قبل الطلب.</p></article><article><b>◈ دعم واستفسارات</b><p>تواصل مع المتجر للاستفسار عن الخدمة وشروطها.</p></article><article><b>◈ خدمات مصرّح بها</b><p>نوفّر فقط المنتجات والخدمات التي نملك حق توزيعها، دون نسخ معدّلة غير مصرّح بها.</p></article></div>
+ </section>
+ <section class="faq" id="faq"><h2>الأسئلة الشائعة</h2>
+  <details><summary>كيف أطلب باقة؟</summary><p>اختر الباقة واقرأ تفاصيلها وشروطها، ثم تواصل مع المتجر لتأكيد التوفر وطريقة الطلب.</p></details>
+  <details><summary>ماذا يشمل الضمان؟</summary><p>تُحدد شروط الضمان كتابةً قبل الدفع، بما فيها الحالات المشمولة والاستثناءات وطريقة معالجة المشكلة.</p></details>
+  <details><summary>هل الدفع متاح في هذه النسخة؟</summary><p>هذه نسخة تجريبية للعرض فقط؛ لا تجمع مدفوعات ولا تحفظ بيانات شخصية.</p></details>
+ </section>
+</main>
+<footer>HMX · BUY & ENJOY — نسخة تجريبية غير مخصصة لاستقبال المدفوعات</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="dialog"><h3 id="modalTitle">تفاصيل الباقة</h3><p id="modalBody"></p><div class="actions"><button onclick="showContact()">استفسار عن الطلب</button><button class="secondary" onclick="closeModal()">إغلاق</button></div><div class="notice">لا تدفع قبل استلام شروط الخدمة والضمان مكتوبة والتحقق من نظامية المنتج.</div></div></div>
+<script>
+function choose(name,price,duration,warranty){
+ document.getElementById('modalTitle').textContent='الباقة '+name;
+ document.getElementById('modalBody').textContent='السعر: '+price+' ريال — المدة: '+duration+' — الضمان: '+warranty+'. هذه معاينة فقط وليست عملية شراء.';
+ document.getElementById('modal').classList.add('show');
+}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function showContact(){closeModal();alert('أضف وسيلة دعم رسمية بعد تجهيزها. لا تشارك كلمات المرور أو رموز التحقق مع أي متجر.')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+</script>
+</body></html>
